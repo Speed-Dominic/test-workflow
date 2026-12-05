@@ -1,0 +1,6 @@
+{
+  "name": "Test Workflow",
+  "description": "Confidential browser-local case preparation workspace for advocates with PDF reading, typed notes, side-by-side comparison, chronology, and courtroom prepared points.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
